@@ -2,6 +2,14 @@
 
 Clean right-to-left text support for AI coding chats in Visual Studio Code — without recoloring messages, adding borders, or redesigning the interface.
 
+[![Visual Studio Marketplace](https://img.shields.io/visual-studio-marketplace/v/Kodeline.pure-agent-rtl?label=Marketplace)](https://marketplace.visualstudio.com/items?itemName=Kodeline.pure-agent-rtl)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/Kodeline.pure-agent-rtl)](https://marketplace.visualstudio.com/items?itemName=Kodeline.pure-agent-rtl)
+[![Rating](https://img.shields.io/visual-studio-marketplace/r/Kodeline.pure-agent-rtl)](https://marketplace.visualstudio.com/items?itemName=Kodeline.pure-agent-rtl)
+[![GitHub release](https://img.shields.io/github/v/release/kodeline/pure-agent-rtl)](https://github.com/kodeline/pure-agent-rtl/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+[Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Kodeline.pure-agent-rtl) · [GitHub](https://github.com/kodeline/pure-agent-rtl) · [Latest release](https://github.com/kodeline/pure-agent-rtl/releases/latest) · [Report an issue](https://github.com/kodeline/pure-agent-rtl/issues)
+
 Pure Agent RTL currently supports:
 
 - OpenAI Codex
@@ -44,11 +52,20 @@ Click the `RTL: Auto` item in the VS Code status bar, or open the Command Palett
 
 ## Installation and first run
 
-1. Install Pure Agent RTL.
-2. Allow it to activate after VS Code starts.
-3. Choose **Auto** from the status bar menu.
-4. Run `Developer: Reload Window` when prompted.
-5. Open Codex, Claude Code, or Gemini Code Assist normally.
+Install it from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Kodeline.pure-agent-rtl), or run:
+
+```bash
+code --install-extension Kodeline.pure-agent-rtl
+```
+
+You can also download the latest VSIX from [GitHub Releases](https://github.com/kodeline/pure-agent-rtl/releases/latest).
+
+Then:
+
+1. Allow Pure Agent RTL to activate after VS Code starts.
+2. Choose **Auto** from the status bar menu.
+3. Run `Developer: Reload Window` when prompted.
+4. Open Codex, Claude Code, or Gemini Code Assist normally.
 
 Pure Agent RTL does not create a replacement chat window. It adjusts the existing chat surfaces provided by the supported agent extensions.
 
