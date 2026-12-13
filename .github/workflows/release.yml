@@ -1,0 +1,37 @@
+name: release
+
+# Publishing from CI, not from a personal account, so each release is credited to github-actions[bot].
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check and test
+        run: |
+          npm run check
+          npm test
+
+      - name: Package the extension
+        run: npx --yes @vscode/vsce package --allow-missing-repository
+
+      - name: Publish the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          notes="$(awk -v v="$version" '$0 ~ "^## " v " " {found=1; next} found && /^## / {exit} found {print}' CHANGELOG.md)"
+          gh release create "$GITHUB_REF_NAME" "pure-agent-rtl-${version}.vsix" \
+            --title "Pure Agent RTL ${version}" \
+            --notes "${notes:-See CHANGELOG.md}"
