@@ -2,6 +2,12 @@
 
 All notable changes to Pure Agent RTL are documented here.
 
+## 1.2.0 — 2026-12-13
+
+- Moved to the Kodeline organization: github.com/kodeline/pure-agent-rtl.
+- The extension ID is now `Kodeline.pure-agent-rtl`. If you installed an earlier VSIX, uninstall it before installing this one.
+- Releases are now built and published by GitHub Actions.
+
 ## 1.1.4 — 2026-07-21
 
 - Kept Claude's conversation title synchronized with the per-chat RTL toggle.
